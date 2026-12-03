@@ -4,7 +4,6 @@ Multi-instance Docusaurus 3 documentation portal for the TestBench Ecosystem by 
 
 ## Repository layout
 
-
 ```
 imbus/                                          # GitHub org / parent folder
 ├── testbench-ecosystem-documentation/          # This repo (Docusaurus site)
